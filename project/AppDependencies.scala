@@ -3,8 +3,8 @@ import sbt.*
 
 object AppDependencies {
   val playVersion   = "play-30"
-  val bootstrap_ver = "10.7.0"
-  val mongo_ver     = "2.12.0"
+  val bootstrap_ver = "10.10.0"
+  val mongo_ver     = "2.15.0"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc"       %% s"bootstrap-backend-$playVersion" % bootstrap_ver,
